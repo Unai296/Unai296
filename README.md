@@ -1,7 +1,7 @@
 # ¡Hola! Soy Unai 👋
 
 <p align="center">
-🚀 Founder de <b>Nova's Corporation</b> · Arquitecto de software · Builder de sistemas · Enfocado en innovación, escalabilidad y productos reales
+🚀 Fundador de <b>Nova's Corporation</b> · Arquitecto de software · Builder de sistemas · Enfocado en innovación, escalabilidad y productos reales
 </p>
 
 ---
