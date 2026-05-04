@@ -45,14 +45,14 @@ Nos enfocamos en transformar ideas en productos digitales escalables, modernos y
 
 ## 📫 Contacto
 
-- 🌐 Web: *próximamente en Nova’s Corporation*
+- 🌐 Web: *https://novas-corporation.vercel.app/*
 - 📧 Email: `unaisanchidrian@gmail.com`
 
 ---
 
 🔥 *Construimos sistemas que no solo funcionan — sino que escalan, impactan y evolucionan.*
 
-* 🌐 **Sitio Web:** 
+* 🌐 **Sitio Web:*https://novas-corporation.vercel.app/* 
 * 📧 **Email:** unaisanchidrian@gmail.com
 
 ---
