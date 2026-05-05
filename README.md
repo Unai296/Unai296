@@ -6,7 +6,7 @@
 
 ---
 
-## 🏢 Sobre Nova's Corporation
+## Sobre Nova's Corporation
 
 En **Nova's Corporation**, no hacemos solo código: construimos sistemas completos que resuelven problemas reales.
 
@@ -14,17 +14,17 @@ Nos enfocamos en transformar ideas en productos digitales escalables, modernos y
 
 ---
 
-## 🎯 Lo que hacemos
+## Lo que hacemos
 
-- ⚡ **Desarrollo de software avanzado**: aplicaciones web y sistemas completos
-- 🧠 **Arquitectura de sistemas**: estructuras escalables, limpias y mantenibles
-- 🔐 **Plataformas seguras**: autenticación, bases de datos y lógica robusta
-- 🚀 **Productos digitales completos**: desde idea → diseño → desarrollo → despliegue
-- 📊 **Optimización de procesos**: automatización y eficiencia empresarial
+- **Desarrollo de software avanzado**: aplicaciones web y sistemas completos
+- **Arquitectura de sistemas**: estructuras escalables, limpias y mantenibles
+- **Plataformas seguras**: autenticación, bases de datos y lógica robusta
+- **Productos digitales completos**: desde idea → diseño → desarrollo → despliegue
+- **Optimización de procesos**: automatización y eficiencia empresarial
 
 ---
 
-## 🛠️ Stack tecnológico
+## Stack tecnológico
 
 <p align="center">
 
@@ -34,7 +34,7 @@ Nos enfocamos en transformar ideas en productos digitales escalables, modernos y
 
 ---
 
-## 🌍 Proyectos en desarrollo
+## Proyectos en desarrollo
 
 - **Nova Core System** — arquitectura base de todos nuestros sistemas internos
 - **Droply** — plataforma SaaS de tienda digital y automatización de ventas
@@ -50,7 +50,7 @@ Nos enfocamos en transformar ideas en productos digitales escalables, modernos y
 
 ---
 
-🔥 *Construimos sistemas que no solo funcionan — sino que escalan, impactan y evolucionan.*
+ *Construimos sistemas que no solo funcionan — sino que escalan, impactan y evolucionan.*
 
 * 🌐 **Sitio Web:*https://novas-corporation.vercel.app/* 
 * 📧 **Email:** unaisanchidrian@gmail.com
