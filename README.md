@@ -21,12 +21,7 @@ Arquitecto de software · Builder de sistemas
 
 ## Proyectos Realizados/Contribuidos
 
-- **Nova Core System** — arquitectura base de todos nuestros sistemas internos
-- **Droply** — plataforma SaaS de tienda digital y automatización de ventas
-- **Viro DTF** — configurador de productos personalizados (serigrafía, vinilo, bordados, neón)
-- **Maillart Burger** — Plataforma web diseñada para mejorar presencia y rendimiento **(en desarrollo)**
 - **Meulify** — Reproductor de musica sin anuncios.
-
 
 ---
 
